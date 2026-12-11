@@ -1,14 +1,19 @@
 <h1 align="center">👋 Hi, I'm Paulo Cesar</h1>
-<h3 align="center">Front-end Developer & Growth Engineer</h3>
+<h3 align="center">Front-end Developer & Growth Engineer — Next.js · TypeScript · Conversion Tracking</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/paulo-cesar-tech-mkt/" target="_blank">
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20Roles-2ea44f?style=for-the-badge" alt="Open to remote roles">
+  <img src="https://img.shields.io/badge/Based%20in-Brazil%20(UTC--3)-0D1117?style=for-the-badge" alt="Based in Brazil, UTC-3">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/paulo-cesar-techmkt/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:paulo.pereira.jr.s@gmail.com">
     <img src="https://img.shields.io/badge/-Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-  <a href="sintoniasolutions.com.br" target="_blank">
+  <a href="https://portfolio-paulo-nine.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/-Portfolio-%23050505?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
   </a>
 </p>
@@ -17,28 +22,55 @@
 
 ### 👨‍💻 About me
 
-My differentiator isn't just writing code, but building platforms focused on **sales performance, conversion rate optimization (CRO), and ROAS predictability**. I bridge the gap between software engineering and data intelligence.
+I build web products that are fast **and** measurable. My edge is combining front-end engineering with growth: **conversion rate optimization (CRO), server-side tracking and ROAS predictability**. I bridge the gap between software engineering and data intelligence, so the teams I work with know exactly which pages, features and campaigns drive revenue.
 
-- 👀 **Currently focusing on:** Developing high-performance web platforms with Next.js and advanced Server-side Tracking.
-- 🌱 **Currently learning:** Data Science and diving deeper into Front-end architecture.
-- 🚀 **Building:** Scalable solutions for the digital market at Sintonia Solutions.
-- 💡 **Expertise:** Core Web Vitals, Technical SEO, GA4, Google Ads, and Meta Pixel API.
-- 🌑 **Fun fact:** I love shaving off milliseconds from page load times and cross-referencing data to find sales bottlenecks.
+- 💼 **Looking for:** remote Front-end / Full-stack (Next.js) or Growth Engineering roles with international teams.
+- 👀 **Currently focusing on:** high-performance web platforms with Next.js and advanced server-side tracking.
+- 🤖 **Recently built:** a full-stack product review platform with tRPC, Supabase, n8n automations and AI summaries (Mastra).
+- 🌱 **Currently learning:** Data Science and front-end architecture.
+- 💡 **Expertise:** Core Web Vitals, Technical SEO, GA4, Google Ads, Meta Pixel & Conversions API.
+- ⚡ **Fun fact:** I love shaving milliseconds off page loads and cross-referencing data to find sales bottlenecks.
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
+**Front-end**
 <p align="left">
-  <img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>
   <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React"/>
   <img src="https://img.shields.io/badge/typescript-%230074c1.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
-  <img src="https://img.shields.io/badge/Google%20Analytics-E37400?style=for-the-badge&logo=google%20analytics&logoColor=white" alt="GA4"/>
-  <img src="https://img.shields.io/badge/Google%20Ads-4285F4?style=for-the-badge&logo=google%20ads&logoColor=white" alt="Google Ads"/>
-  <img src="https://img.shields.io/badge/Meta%20Ads-0668E1?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Ads"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion"/>
 </p>
+
+**Back-end, data & automation**
+<p align="left">
+  <img src="https://img.shields.io/badge/tRPC-2596BE?style=for-the-badge&logo=trpc&logoColor=white" alt="tRPC"/>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+</p>
+
+**Growth & analytics**
+<p align="left">
+  <img src="https://img.shields.io/badge/Google%20Analytics%204-E37400?style=for-the-badge&logo=google%20analytics&logoColor=white" alt="GA4"/>
+  <img src="https://img.shields.io/badge/Google%20Ads-4285F4?style=for-the-badge&logo=google%20ads&logoColor=white" alt="Google Ads"/>
+  <img src="https://img.shields.io/badge/Meta%20Ads%20%26%20CAPI-0668E1?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Ads"/>
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| **[Product Review & Engagement Platform](https://github.com/paulocesardev8/modulo-engajamento-sistema-avaliacao-produto)** | Full-stack app where users review products; n8n workflows react to new reviews and an AI agent summarizes feedback. | Next.js 16, tRPC, Supabase, Mastra AI, n8n, shadcn/ui |
+| **[Personal Portfolio](https://github.com/paulocesardev8/portfolio-paulo)** · [live](https://portfolio-paulo-nine.vercel.app/) | Performance-focused portfolio with motion design and conversion tracking built in. | Next.js 16, Tailwind v4, Framer Motion, Meta Pixel |
+| **[SG Brasil — Landing Page](https://github.com/paulocesardev8/sg-brasil-landing-page)** · [live](https://sg-brasil-landing-page.vercel.app) | Conversion-oriented landing page and product showcase for a premium porcelain tile brand, exported as a static site. | Next.js, React, Tailwind CSS |
+| **[Sintonia Solutions](https://sintoniasolutions.com.br)** | My growth & paid-traffic business: lightweight, fast-loading sales pages wired to Meta/GA4 conversion APIs. | HTML, CSS, vanilla JS, Vercel |
 
 ---
 
@@ -50,7 +82,4 @@ My differentiator isn't just writing code, but building platforms focused on **s
 
 ---
 
-### 🚀 Featured Projects
-
-* **[Sintonia Solutions](https://sintoniasolutions.com.br)** - High-performance sales platform tailored for digital services and mentorships. Built with Next.js, SSR, and native integration with conversion APIs (Meta/GA4).
-* **[Modern Portfolio](https://portfolio-paulo-nine.vercel.app/)** - Personal portfolio developed with Next.js, Tailwind v4, and pure CSS animations focused on premium design and high performance.
+<p align="center"><i>Open to remote opportunities worldwide — feel free to reach out on <a href="https://www.linkedin.com/in/paulo-cesar-techmkt/">LinkedIn</a> or by <a href="mailto:paulo.pereira.jr.s@gmail.com">email</a>.</i></p>
