@@ -67,10 +67,10 @@ I build web products that are fast **and** measurable. My edge is combining fron
 
 | Project | What it is | Stack |
 |---|---|---|
+| **[Sintonia Solutions — Landing Page & Server-side Tracking](https://github.com/paulocesardev8/sintonia-landing)** · [live](https://sintoniasolutions.com.br) | Framework-free, high-performance site for my growth business: hero video cut by ~90%, on-demand Three.js scenes, leads sent to Trello via Vercel Functions, and purchases tracked server-side with the Meta Conversions API (Event Match Quality ~6 → ~9). | HTML, CSS, vanilla JS, Three.js, Vercel Functions, Meta CAPI |
 | **[Product Review & Engagement Platform](https://github.com/paulocesardev8/modulo-engajamento-sistema-avaliacao-produto)** | Full-stack app where users review products; n8n workflows react to new reviews and an AI agent summarizes feedback. | Next.js 16, tRPC, Supabase, Mastra AI, n8n, shadcn/ui |
 | **[Personal Portfolio](https://github.com/paulocesardev8/portfolio-paulo)** · [live](https://portfolio-paulo-nine.vercel.app/) | Performance-focused portfolio with motion design and conversion tracking built in. | Next.js 16, Tailwind v4, Framer Motion, Meta Pixel |
 | **[SG Brasil — Landing Page](https://github.com/paulocesardev8/sg-brasil-landing-page)** · [live](https://sg-brasil-landing-page.vercel.app) | Conversion-oriented landing page and product showcase for a premium porcelain tile brand, exported as a static site. | Next.js, React, Tailwind CSS |
-| **[Sintonia Solutions](https://sintoniasolutions.com.br)** | My growth & paid-traffic business: lightweight, fast-loading sales pages wired to Meta/GA4 conversion APIs. | HTML, CSS, vanilla JS, Vercel |
 
 ---
 
