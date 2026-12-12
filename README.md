@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hi, I'm Paulo Cesar</h1>
-<h3 align="center">Front-end Developer & Growth Engineer — Next.js · TypeScript · Conversion Tracking</h3>
+<h3 align="center">Front-end Developer & Growth Engineer — Next.js · TypeScript · Web Performance · Server-side Tracking</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to-Remote%20Roles-2ea44f?style=for-the-badge" alt="Open to remote roles">
